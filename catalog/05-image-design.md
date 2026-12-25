@@ -231,18 +231,18 @@ Tags: image-design
 Registry ID: tesseract-ocr
 Verification: seed; current details require review
 
-### [만화 번역기 AI](https://www.mangatranslate.com/ko/ai-manga-translator/)
+### [AI Manga Translator](https://www.mangatranslate.com/ko/ai-manga-translator/)
 
-만화 번역기 AI는 Ficory LLC가 운영하는 기업급 온라인 만화 리더·번역기로서 100개 이상의 언어와 서비스가 지원하는 모든 번역 언어를 제공하고, 개인 사용자에게 여러 페이지의 일괄 번역과 용어·요구에 맞춘 맞춤 번역을 제공하며, 스튜디오에 완전한 온라인 Photoshop 스타일 편집기를 제공하고, 개발자와 개인 사용자에게 번역 기능을 개인 작업 흐름에 통합하는 API를 제공합니다.
+Ficory LLC describes AI Manga Translator as an enterprise-oriented online manga reader and translator supporting more than 100 languages and all translation languages offered by the service. It offers multi-page batch translation and translations tailored to individual users' terminology and requirements, an online Photoshop-style editor for studios, and an API for developers and individuals to integrate translation into their workflows.
 
 Resource type: product
 Tags: image-design, manga-translation, api
 Registry ID: mangatranslate
 Verification: needs_review; vendor-submitted Korean entry, 2026-10-15
 
-접근 및 요금: 브라우저에서 사용하는 상용 Freemium 제품이며, 제한된 무료 크레딧과 선택 가능한 유료 이용 방식을 제공합니다. 무료 이용은 오픈소스 라이선스나 무제한 API 사용을 뜻하지 않습니다.
+Access and pricing: A commercial freemium, browser-based product offering limited free credits and optional paid plans. Free access does not imply an open-source license or unlimited API usage.
 
-공식 출처: https://www.mangatranslate.com/ko/ai-manga-translator/
+Official source: https://www.mangatranslate.com/ko/ai-manga-translator/
 
 ## Evaluation checklist
 
