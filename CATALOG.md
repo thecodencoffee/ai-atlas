@@ -1,6 +1,6 @@
 # AI Atlas Catalog
 
-A structured index of AI products, model families, APIs, frameworks, infrastructure and research resources. Registry size: 293 records (292 discovery seeds and 1 source-checked entry) across 12 broad categories; this is a curated starting point, not literal exhaustive coverage.
+A structured index of AI products, model families, APIs, frameworks, infrastructure and research resources. Registry size: 294 records (292 discovery seeds and 2 source-checked entries) across 12 broad categories; this is a curated starting point, not literal exhaustive coverage.
 
 - [Assistants and General-Purpose AI](catalog/01-assistants.md) — 20 entries
 - [Search, Research and Knowledge Discovery](catalog/02-search-research.md) — 20 entries
@@ -13,7 +13,7 @@ A structured index of AI products, model families, APIs, frameworks, infrastruct
 - [AI APIs, Providers and Inference Platforms](catalog/09-apis-inference.md) — 25 entries
 - [Open Models, Local AI and Model Development](catalog/10-open-models-local-ai.md) — 24 entries
 - [Data, RAG, Evaluation and AI Security](catalog/11-data-rag-evaluation.md) — 28 entries
-- [Education, Science and Industry AI](catalog/12-education-science-industry.md) — 28 entries
+- [Education, Science and Industry AI](catalog/12-education-science-industry.md) — 29 entries
 
 ## Dynamic discovery sources
 

@@ -10949,5 +10949,54 @@
     ],
     "date_added": "2026-10-11",
     "related_ids": []
+  },
+  {
+    "id": "healthvietnam",
+    "name": "HealthVietnam",
+    "resource_type": "product",
+    "primary_category": "Education, Science and Industry AI",
+    "secondary_categories": [
+      "education-science-industry",
+      "agents-automation"
+    ],
+    "description": "Multilingual digital health toolkit and Vietnam medical facility directory providing 60 browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ medical facility records, 5 SKILL.md agent skills, and a zero-auth read-only Remote MCP server (12 tools).",
+    "official_url": "https://healthvietnam.com",
+    "documentation_url": "https://github.com/healthvietnam/healthvietnam.com",
+    "organization": "HealthVietnam",
+    "modalities": [
+      "text"
+    ],
+    "capabilities": [
+      "clinical calculators (60 browser-private tools)",
+      "evidence-based health quizzes (52 across 28 specialties)",
+      "Vietnam medical and BHYT facility directory (134,700+)",
+      "read-only remote MCP server (12 tools)",
+      "SKILL.md clinical and nutrition skills (5)"
+    ],
+    "deployment": [
+      "hosted_app",
+      "api"
+    ],
+    "access_model": "Free public web platform across 15 languages (8 live SEA editions plus 7 reference gateways), OpenAPI 3.1 spec, read-only HTTP MCP endpoint, and GitHub SKILL.md skills",
+    "pricing_model": "Free public access with no authentication required for web tools or read-only MCP",
+    "license_name": "CC-BY-4.0 (skills, schemas, documentation); web platform proprietary",
+    "license_url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE",
+    "status": "early_stage",
+    "record_status": "verified",
+    "last_verified": "2026-12-25",
+    "source_urls": [
+      "https://healthvietnam.com",
+      "https://healthvietnam.com/mcp",
+      "https://healthvietnam.com/openapi.json",
+      "https://github.com/healthvietnam/healthvietnam.com",
+      "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE"
+    ],
+    "notes": [
+      "Educational health reference only; does not provide medical diagnosis or store PHI (Zero-PHI telemetry).",
+      "CC-BY-4.0 applies to the public repository skills, OpenAPI/MCP documentation, and specs; the hosted web application software is proprietary.",
+      "Verification covers primary-source endpoints and repository metadata checked on 2026-12-25, not clinical outcome validation."
+    ],
+    "date_added": "2026-12-25",
+    "related_ids": []
   }
 ]

@@ -6,6 +6,19 @@ Education, scientific modeling, biology, healthcare, legal, financial, enterpris
 
 ## Directory
 
+### [HealthVietnam](https://healthvietnam.com)
+
+Multilingual digital health toolkit and Vietnam medical facility directory providing 60 browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ medical facility records, 5 SKILL.md agent skills, and a zero-auth read-only Remote MCP server (12 tools).
+
+Resource type: product
+Tags: education-science-industry, agents-automation
+Registry ID: healthvietnam
+Verification: primary-source metadata checked on 2026-12-25; not clinically audited
+
+Access: free web interface (15-language directory: 8 live SEA editions + 7 reference gateways), read-only HTTP MCP endpoint (`https://healthvietnam.com/mcp`), OpenAPI 3.1 (`https://healthvietnam.com/openapi.json`), and GitHub `SKILL.md` skills; educational reference only (Zero-PHI).
+License and pricing: Free public access without API key. Public skills, schemas, and documentation are `CC-BY-4.0`; the hosted web platform software is proprietary.
+Sources: [Website](https://healthvietnam.com), [repository](https://github.com/healthvietnam/healthvietnam.com), [MCP](https://healthvietnam.com/mcp), [OpenAPI](https://healthvietnam.com/openapi.json), [license](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE).
+
 ### [Khanmigo](https://www.khanacademy.org/khan-labs)
 
 AI tutoring and learning support
