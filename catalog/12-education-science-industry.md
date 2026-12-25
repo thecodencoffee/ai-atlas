@@ -8,16 +8,16 @@ Education, scientific modeling, biology, healthcare, legal, financial, enterpris
 
 ### [HealthVietnam](https://healthvietnam.com)
 
-Multilingual digital health toolkit and Vietnam medical facility directory providing 60 browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ medical facility records, 5 SKILL.md agent skills, and a zero-auth read-only Remote MCP server (12 tools).
+Multilingual health reference platform and Vietnam medical facility directory with documented clinical calculators, health quizzes, facility datasets, read-only MCP endpoint, and SKILL.md agent skills.
 
 Resource type: product
 Tags: education-science-industry, agents-automation
 Registry ID: healthvietnam
-Verification: primary-source metadata checked on 2026-12-25; not clinically audited
+Verification: primary-source metadata checked on 2026-12-25; capabilities and quotas are source-documented, not independently clinically or runtime verified
 
-Access: free web interface (15-language directory: 8 live SEA editions + 7 reference gateways), read-only HTTP MCP endpoint (`https://healthvietnam.com/mcp`), OpenAPI 3.1 (`https://healthvietnam.com/openapi.json`), and GitHub `SKILL.md` skills; educational reference only (Zero-PHI).
-License and pricing: Free public access without API key. Public skills, schemas, and documentation are `CC-BY-4.0`; the hosted web platform software is proprietary.
-Sources: [Website](https://healthvietnam.com), [repository](https://github.com/healthvietnam/healthvietnam.com), [MCP](https://healthvietnam.com/mcp), [OpenAPI](https://healthvietnam.com/openapi.json), [license](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE).
+Access: web interface (15-language directory), OpenAPI 3.1 (`https://healthvietnam.com/openapi.json`), read-only HTTP MCP (`https://healthvietnam.com/mcp`), and repository `SKILL.md` files. Public API access is subject to HV-Shield fair-use quotas (100 req/day/IP; 20 req/day datacenter/VPN/proxy ASNs; Verified Bots exempt), and some endpoints enforce bot challenges; educational reference only (Zero-PHI).
+License and pricing: Free fair-use tier for non-commercial research and individual agent use with mandatory canonical HTML URL attribution. Commercial integration, bulk snapshots, allowlisting, and SLAs require a separate Commercial Data License (`https://healthvietnam.com/ai-agent#licensing`). Repository skills, schemas, and docs are `CC-BY-4.0`; the hosted web platform software is proprietary.
+Sources: [Website](https://healthvietnam.com), [licensing](https://healthvietnam.com/ai-agent#licensing), [OpenAPI](https://healthvietnam.com/openapi.json), [MCP](https://healthvietnam.com/mcp), [repository](https://github.com/healthvietnam/healthvietnam.com), [license](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE).
 
 ### [Khanmigo](https://www.khanacademy.org/khan-labs)
 

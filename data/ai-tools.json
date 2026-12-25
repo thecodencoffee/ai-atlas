@@ -10959,7 +10959,7 @@
       "education-science-industry",
       "agents-automation"
     ],
-    "description": "Multilingual digital health toolkit and Vietnam medical facility directory providing 60 browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ medical facility records, 5 SKILL.md agent skills, and a zero-auth read-only Remote MCP server (12 tools).",
+    "description": "Multilingual health reference platform and Vietnam medical facility directory with documented clinical calculators, health quizzes, facility datasets, read-only MCP endpoint, and SKILL.md agent skills.",
     "official_url": "https://healthvietnam.com",
     "documentation_url": "https://github.com/healthvietnam/healthvietnam.com",
     "organization": "HealthVietnam",
@@ -10967,34 +10967,36 @@
       "text"
     ],
     "capabilities": [
-      "clinical calculators (60 browser-private tools)",
-      "evidence-based health quizzes (52 across 28 specialties)",
-      "Vietnam medical and BHYT facility directory (134,700+)",
-      "read-only remote MCP server (12 tools)",
-      "SKILL.md clinical and nutrition skills (5)"
+      "clinical calculators (60 documented)",
+      "health quizzes (52 documented across 28 specialties)",
+      "Vietnam medical facility registry (134,700+ documented entries)",
+      "read-only remote MCP server (12 documented tools)",
+      "SKILL.md clinical and nutrition skills (5 in repository)"
     ],
     "deployment": [
       "hosted_app",
       "api"
     ],
-    "access_model": "Free public web platform across 15 languages (8 live SEA editions plus 7 reference gateways), OpenAPI 3.1 spec, read-only HTTP MCP endpoint, and GitHub SKILL.md skills",
-    "pricing_model": "Free public access with no authentication required for web tools or read-only MCP",
-    "license_name": "CC-BY-4.0 (skills, schemas, documentation); web platform proprietary",
-    "license_url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE",
+    "access_model": "Public web interface (15-language directory), OpenAPI 3.1 spec, read-only HTTP MCP endpoint, and GitHub SKILL.md files. Public API fair-use quota via HV-Shield: 100 req/day/IP (20 req/day on datacenter/VPN/proxy ASNs; Verified Bots exempt); some endpoints may enforce bot challenges.",
+    "pricing_model": "Free fair-use access for non-commercial research and individual agent use with mandatory canonical HTML URL attribution; separate Commercial Data License required for commercial integration, bulk snapshots, allowlisting, or SLA.",
+    "license_name": "Proprietary web platform & Commercial Data License for API commercial use; CC-BY-4.0 for repository skills, schemas, and docs",
+    "license_url": "https://healthvietnam.com/ai-agent#licensing",
     "status": "early_stage",
     "record_status": "verified",
     "last_verified": "2026-12-25",
     "source_urls": [
       "https://healthvietnam.com",
+      "https://healthvietnam.com/ai-agent#licensing",
       "https://healthvietnam.com/mcp",
       "https://healthvietnam.com/openapi.json",
       "https://github.com/healthvietnam/healthvietnam.com",
       "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE"
     ],
     "notes": [
-      "Educational health reference only; does not provide medical diagnosis or store PHI (Zero-PHI telemetry).",
-      "CC-BY-4.0 applies to the public repository skills, OpenAPI/MCP documentation, and specs; the hosted web application software is proprietary.",
-      "Verification covers primary-source endpoints and repository metadata checked on 2026-12-25, not clinical outcome validation."
+      "Capabilities, counts (60 calculators, 52 quizzes, 134,700+ facilities), and quotas reflect primary-source documentation checked on 2026-12-25; not independently clinically or runtime verified.",
+      "Non-commercial redistribution requires mandatory canonical HTML URL attribution; commercial usage, bulk snapshots, and dedicated allowlisting require a separate Commercial Data License.",
+      "Repository SKILL.md files, schemas, and documentation are licensed under CC-BY-4.0; the hosted web application software is proprietary.",
+      "Educational reference only; does not provide medical diagnosis or store user health records (Zero-PHI telemetry)."
     ],
     "date_added": "2026-12-25",
     "related_ids": []
