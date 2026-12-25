@@ -10949,5 +10949,56 @@
     ],
     "date_added": "2026-10-11",
     "related_ids": []
+  },
+  {
+    "id": "healthvietnam",
+    "name": "HealthVietnam",
+    "resource_type": "product",
+    "primary_category": "Education, Science and Industry AI",
+    "secondary_categories": [
+      "education-science-industry",
+      "agents-automation"
+    ],
+    "description": "Multilingual health reference platform and Vietnam medical facility directory with documented clinical calculators, health quizzes, facility datasets, read-only MCP endpoint, and SKILL.md agent skills.",
+    "official_url": "https://healthvietnam.com",
+    "documentation_url": "https://github.com/healthvietnam/healthvietnam.com",
+    "organization": "HealthVietnam",
+    "modalities": [
+      "text"
+    ],
+    "capabilities": [
+      "clinical calculators (60 documented)",
+      "health quizzes (52 documented across 28 specialties)",
+      "Vietnam medical facility registry (134,700+ documented entries)",
+      "read-only remote MCP server (12 documented tools)",
+      "SKILL.md clinical and nutrition skills (5 in repository)"
+    ],
+    "deployment": [
+      "hosted_app",
+      "api"
+    ],
+    "access_model": "Public web interface (15-language directory), OpenAPI 3.1 spec, read-only HTTP MCP endpoint, and GitHub SKILL.md files. Public API fair-use quota via HV-Shield: 100 req/day/IP (20 req/day on datacenter/VPN/proxy ASNs; Verified Bots exempt); some endpoints may enforce bot challenges.",
+    "pricing_model": "Free fair-use access for non-commercial research and individual agent use with mandatory canonical HTML URL attribution; separate Commercial Data License required for commercial integration, bulk snapshots, allowlisting, or SLA.",
+    "license_name": "Proprietary web platform & Commercial Data License for API commercial use; CC-BY-4.0 for repository skills, schemas, and docs",
+    "license_url": "https://healthvietnam.com/ai-agent#licensing",
+    "status": "early_stage",
+    "record_status": "verified",
+    "last_verified": "2026-12-25",
+    "source_urls": [
+      "https://healthvietnam.com",
+      "https://healthvietnam.com/ai-agent#licensing",
+      "https://healthvietnam.com/mcp",
+      "https://healthvietnam.com/openapi.json",
+      "https://github.com/healthvietnam/healthvietnam.com",
+      "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE"
+    ],
+    "notes": [
+      "Capabilities, counts (60 calculators, 52 quizzes, 134,700+ facilities), and quotas reflect primary-source documentation checked on 2026-12-25; not independently clinically or runtime verified.",
+      "Non-commercial redistribution requires mandatory canonical HTML URL attribution; commercial usage, bulk snapshots, and dedicated allowlisting require a separate Commercial Data License.",
+      "Repository SKILL.md files, schemas, and documentation are licensed under CC-BY-4.0; the hosted web application software is proprietary.",
+      "Educational reference only; does not provide medical diagnosis or store user health records (Zero-PHI telemetry)."
+    ],
+    "date_added": "2026-12-25",
+    "related_ids": []
   }
 ]
