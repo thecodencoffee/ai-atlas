@@ -222,6 +222,15 @@ Tags: video-3d
 Registry ID: wonder-dynamics
 Verification: seed; current details require review
 
+### [LobbyClip](https://www.lobbyclip.com/)
+
+Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
+
+Resource type: product
+Tags: video-3d
+Registry ID: lobbyclip
+Verification: needs_review; affiliated suggestion awaiting editorial review
+
 ## Evaluation checklist
 
 Test representative inputs and edge cases. Record model/version, plan, date, settings and scoring method. Compare task quality, modality limits, evidence/citations, integration effort, latency, whole-workflow cost, privacy and retention, licenses, geographic access and failure recovery. An upload control does not prove native processing of every format; downloadable weights do not automatically allow commercial use.

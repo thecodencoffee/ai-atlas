@@ -1,13 +1,13 @@
 # AI Atlas Catalog
 
-A structured index of AI products, model families, APIs, frameworks, infrastructure and research resources. Registry size: 294 records (292 discovery seeds and 2 source-checked entries) across 12 broad categories; this is a curated starting point, not literal exhaustive coverage.
+A structured index of AI products, model families, APIs, frameworks, infrastructure and research resources. Registry size: 295 records (292 discovery seeds, 2 source-checked entries and 1 candidate awaiting review) across 12 broad categories; this is a curated starting point, not literal exhaustive coverage.
 
 - [Assistants and General-Purpose AI](catalog/01-assistants.md) — 20 entries
 - [Search, Research and Knowledge Discovery](catalog/02-search-research.md) — 20 entries
 - [Coding and Software Engineering](catalog/03-coding-software.md) — 26 entries
 - [Writing and Productivity](catalog/04-writing-productivity.md) — 24 entries
 - [Image Generation, Design and Vision](catalog/05-image-design.md) — 25 entries
-- [Video, Avatars, Animation and 3D](catalog/06-video-3d.md) — 24 entries
+- [Video, Avatars, Animation and 3D](catalog/06-video-3d.md) — 25 entries
 - [Speech, Voice, Audio and Music](catalog/07-audio-speech-music.md) — 25 entries
 - [Agents, Automation and Tool Protocols](catalog/08-agents-automation.md) — 25 entries
 - [AI APIs, Providers and Inference Platforms](catalog/09-apis-inference.md) — 25 entries

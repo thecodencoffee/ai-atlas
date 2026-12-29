@@ -11000,5 +11000,43 @@
     ],
     "date_added": "2026-12-25",
     "related_ids": []
+  },
+  {
+    "id": "lobbyclip",
+    "name": "LobbyClip",
+    "resource_type": "product",
+    "primary_category": "Video, Avatars, Animation and 3D",
+    "secondary_categories": [
+      "video-3d"
+    ],
+    "description": "Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation.",
+    "official_url": "https://www.lobbyclip.com/",
+    "documentation_url": null,
+    "organization": null,
+    "modalities": [
+      "image",
+      "video"
+    ],
+    "capabilities": [
+      "photo-to-video"
+    ],
+    "deployment": [
+      "hosted_app"
+    ],
+    "access_model": "Hosted web interface",
+    "pricing_model": "Paid MP4 generation; free photo-layout previews",
+    "license_name": null,
+    "license_url": null,
+    "status": "active",
+    "record_status": "needs_review",
+    "last_verified": null,
+    "source_urls": [
+      "https://www.lobbyclip.com/"
+    ],
+    "notes": [
+      "Affiliated suggestion by an authorized AI assistant on behalf of creator jimmysenior; awaiting editorial review. Closed-source web product; no public API."
+    ],
+    "date_added": "2026-12-29",
+    "related_ids": []
   }
 ]
