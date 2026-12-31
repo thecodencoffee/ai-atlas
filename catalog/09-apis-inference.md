@@ -6,6 +6,19 @@ Model APIs, multi-provider routing, hosted inference and enterprise serving plat
 
 ## Directory
 
+### [MartLLM](https://martllm.com)
+
+One API key and prepaid balance for video, picture, music, speech and text models, with REST endpoints and MCP servers so AI agents can price and make media requests.
+
+Resource type: api_provider
+Tags: apis-inference, video-3d, image-design, audio-speech-music, agents-automation
+Registry ID: martllm
+Verification: primary-source check on 2026-12-31 (live model list, MCP endpoints and docs); submitted by the MartLLM team, not an independent quality audit
+
+Access: REST API at `https://api.martllm.com/v1` (OpenAI- and Anthropic-compatible chat, plus video, image, music and speech endpoints) with an API key. MCP over Streamable HTTP: sign-in connector `https://api.martllm.com/mcp/connect` (OAuth), API-key server `https://api.martllm.com/mcp`, and keyless read-only `https://api.martllm.com/mcp/public` (`list_models`, `get_model`, `quote`). On 2026-12-31 `GET /v1/models` listed 577 video, 287 image, 82 music and 42 speech models; the list is live and changes.
+License and pricing: proprietary hosted service. Prepaid, usage-based: each model's price is listed on its model page and in `GET /v1/models`; credit is added from $5. A request can be priced first with a free dry run (`"validate": true`) or the keyless `quote` tool, and failed requests are not billed. Requests are served by third-party providers of each model.
+Sources: [Website](https://martllm.com), [MCP docs](https://martllm.com/docs/mcp), [quickstart](https://martllm.com/docs/quickstart), [llms.txt](https://martllm.com/llms.txt), [model list](https://api.martllm.com/v1/models), [terms](https://martllm.com/terms).
+
 ### [OpenAI API](https://platform.openai.com/docs)
 
 API for supported language, reasoning, image and audio tasks
