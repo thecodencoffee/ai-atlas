@@ -11099,5 +11099,61 @@
     "related_ids": [
       "model-context-protocol"
     ]
+  },
+  {
+    "id": "martllm",
+    "name": "MartLLM",
+    "resource_type": "api_provider",
+    "primary_category": "AI APIs, Providers and Inference Platforms",
+    "secondary_categories": [
+      "apis-inference",
+      "video-3d",
+      "image-design",
+      "audio-speech-music",
+      "agents-automation"
+    ],
+    "description": "One API key and prepaid balance for video, picture, music, speech and text models, with REST endpoints and MCP servers so AI agents can price and make media requests.",
+    "official_url": "https://martllm.com",
+    "documentation_url": "https://martllm.com/docs/quickstart",
+    "organization": "MartLLM",
+    "modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "capabilities": [
+      "Video, image, music and speech generation through one API",
+      "OpenAI- and Anthropic-compatible chat endpoints",
+      "Free dry-run pricing of a request before it is made",
+      "Remote MCP servers: OAuth sign-in, API key, and keyless read-only pricing"
+    ],
+    "deployment": [
+      "api",
+      "cloud"
+    ],
+    "access_model": "REST API at https://api.martllm.com/v1 (OpenAI- and Anthropic-compatible chat, plus video, image, music and speech endpoints) with an API key. MCP over Streamable HTTP: sign-in connector https://api.martllm.com/mcp/connect (OAuth), API-key server https://api.martllm.com/mcp, and keyless read-only https://api.martllm.com/mcp/public (list_models, get_model, quote).",
+    "pricing_model": "Prepaid, usage-based: each model's price is listed on its model page and in GET /v1/models; credit is added from $5. A request can be priced first with a free dry run (\"validate\": true) or the keyless quote tool, and failed requests are not billed.",
+    "license_name": "Proprietary hosted service",
+    "license_url": "https://martllm.com/terms",
+    "status": "active",
+    "record_status": "verified",
+    "last_verified": "2026-12-31",
+    "source_urls": [
+      "https://martllm.com",
+      "https://martllm.com/docs/mcp",
+      "https://martllm.com/docs/quickstart",
+      "https://martllm.com/llms.txt",
+      "https://api.martllm.com/v1/models",
+      "https://martllm.com/terms"
+    ],
+    "notes": [
+      "Submitted by the MartLLM team. Checked on 2026-12-31: GET /v1/models listed 577 video, 287 image, 82 music and 42 speech models (live list; counts change); /mcp/connect answered an OAuth Bearer challenge; /mcp/public listed list_models, get_model and quote without a key.",
+      "Requests are served by third-party providers of each model; model availability and prices change, so check the live list."
+    ],
+    "date_added": "2026-12-31",
+    "related_ids": [
+      "model-context-protocol"
+    ]
   }
 ]
