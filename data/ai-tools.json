@@ -11155,5 +11155,51 @@
     "related_ids": [
       "model-context-protocol"
     ]
+  },
+  {
+    "id": "infron",
+    "name": "Infron",
+    "resource_type": "api_provider",
+    "primary_category": "AI APIs, Providers and Inference Platforms",
+    "secondary_categories": [
+      "apis-inference"
+    ],
+    "description": "Routes OpenAI-compatible chat requests in a preferred provider order and can restrict each request to the listed providers.",
+    "official_url": "https://infron.ai/",
+    "documentation_url": "https://infron.ai/docs/frameworks-and-integrations/openai-sdk",
+    "organization": "CertainAI, Inc.",
+    "modalities": [
+      "text"
+    ],
+    "capabilities": [
+      "Chat Completions with a provider-qualified model ID",
+      "Per-request provider order and fallback controls",
+      "Public model catalog"
+    ],
+    "deployment": [
+      "api",
+      "cloud"
+    ],
+    "access_model": "List models at https://llm.onerouter.pro/v1/models without a key. Chat Completions requires an Infron API key and a model ID.",
+    "pricing_model": "Usage-based. Rates depend on the model and provider. Top-up fees vary by payment method.",
+    "license_name": "Proprietary hosted service",
+    "license_url": "https://infron.ai/terms-of-use",
+    "status": "active",
+    "record_status": "verified",
+    "last_verified": "2027-01-02",
+    "source_urls": [
+      "https://infron.ai/",
+      "https://infron.ai/docs/frameworks-and-integrations/openai-sdk",
+      "https://infron.ai/docs/routing-and-gateway/inference-provider-routing",
+      "https://infron.ai/docs/models-and-pricing/pricing-and-fee-structure",
+      "https://llm.onerouter.pro/v1/models",
+      "https://infron.ai/terms-of-use"
+    ],
+    "notes": [
+      "Submitted by the Infron team. Checked the documentation and public model list on 2027-01-02. No paid inference was tested.",
+      "Available routes depend on the selected model. With allow_fallbacks set to false, a request may fail if the listed providers are unavailable."
+    ],
+    "date_added": "2027-01-02",
+    "related_ids": []
   }
 ]
