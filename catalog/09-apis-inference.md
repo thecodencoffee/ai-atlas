@@ -208,6 +208,19 @@ Tags: apis-inference
 Registry ID: hugging-face-inference-providers
 Verification: seed; current details require review
 
+### [Infron](https://infron.ai/)
+
+Routes OpenAI-compatible chat requests in a preferred provider order and can restrict each request to the listed providers.
+
+Resource type: api_provider
+Tags: apis-inference
+Registry ID: infron
+Verification: primary sources checked by the Infron team on 2027-01-02 (documentation and public model list). No paid inference was tested.
+
+Access: List models at `https://llm.onerouter.pro/v1/models` without a key. Chat Completions requires an Infron API key and a model ID.
+License and pricing: proprietary hosted service. Usage-based. Rates depend on the model and provider. Top-up fees vary by payment method.
+Sources: [Website](https://infron.ai/), [SDK guide](https://infron.ai/docs/frameworks-and-integrations/openai-sdk), [provider routing](https://infron.ai/docs/routing-and-gateway/inference-provider-routing), [pricing](https://infron.ai/docs/models-and-pricing/pricing-and-fee-structure), [model list](https://llm.onerouter.pro/v1/models), [terms](https://infron.ai/terms-of-use).
+
 ### [OpenRouter](https://openrouter.ai)
 
 Unified multi-model API router
